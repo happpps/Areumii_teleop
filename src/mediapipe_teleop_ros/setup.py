@@ -28,11 +28,15 @@ setup(
     entry_points={
         'console_scripts': [
             'pose_mapper_node = mediapipe_teleop_ros.pose_mapper_node:main',
+            'pose_mapper_node_gripper = mediapipe_teleop_ros.pose_mapper_node_openarm_gripper:main',
             'vision_node = mediapipe_teleop_ros.vision_node:main',
+            'vision_node_with_gripper = mediapipe_teleop_ros.vision_node_with_gripper:main',
             'mapper_node = mediapipe_teleop_ros.mapper_node:main',
             'moveit_target = mediapipe_teleop_ros.moveit_target:main',
             'mapper_node_openarm = mediapipe_teleop_ros.mapper_node_openarm:main',
+            "mapper_node_openarm_gripper = mediapipe_teleop_ros.mapper_node_openarm_gripper:main",
             'moveit_target_openarm = mediapipe_teleop_ros.moveit_target_openarm:main',
+            'areumii_arm_retarget_node = mediapipe_teleop_ros.areumii_arm_retarget_node:main',
         ],
     },
 )

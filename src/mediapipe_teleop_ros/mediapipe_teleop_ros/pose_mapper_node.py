@@ -18,7 +18,7 @@ class PoseMapperNode(Node):
 
         # Servo pose command frame
         # 실제 OpenArm base/world frame에 맞춰 수정 가능
-        self.declare_parameter("command_frame", "world")
+        self.declare_parameter("command_frame", "base_link")
 
         # 현재 EE pose를 읽어올 frame
         # 실제 right arm tip link 이름으로 바꿔야 할 수 있음

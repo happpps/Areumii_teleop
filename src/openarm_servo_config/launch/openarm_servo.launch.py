@@ -92,6 +92,17 @@ def generate_launch_description():
             "/controller_manager",
         ],
     )
+
+    right_gripper_controller_spawner = launch_ros.actions.Node(
+        package="controller_manager",
+        executable="spawner",
+        arguments=[
+            "right_gripper_controller",
+            "-c",
+            "/controller_manager",
+        ],
+    )
+
     # left_arm_controller_spawner = launch_ros.actions.Node(
     #     package="controller_manager",
     #     executable="spawner",
@@ -168,6 +179,7 @@ def generate_launch_description():
             ros2_control_node,
             joint_state_broadcaster_spawner,
             right_arm_controller_spawner,
+            right_gripper_controller_spawner,
             servo_node,
             container,
         ]

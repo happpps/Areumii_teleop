@@ -21,11 +21,11 @@ class VisionNode(Node):
         super().__init__('vision_node')
 
         self.declare_parameter("camera_index", 0)
-        self.declare_parameter("model_path", "pose_landmarker_full.task")
+        self.declare_parameter("model_path", "./pose_landmarker_full.task")
         self.declare_parameter("frame_id", "teleop_frame")
         self.declare_parameter("rate_hz", 15.0)
         self.declare_parameter("show_window", True)
-        self.declare_parameter("mirror_view", True)
+        self.declare_parameter("mirror_view", False)
 
         # Depth reconstruction options
         self.declare_parameter("min_visibility", 0.5)
@@ -34,7 +34,7 @@ class VisionNode(Node):
 
         # Display options
         self.declare_parameter("draw_arm", True)          # master switch
-        self.declare_parameter("draw_left_arm", False)     # left arm overlay + labels
+        self.declare_parameter("draw_left_arm", True)     # left arm overlay + labels
         self.declare_parameter("draw_right_arm", True)    # right arm overlay + labels
         self.declare_parameter("draw_coordinates", True)
 
