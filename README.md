@@ -14,10 +14,3 @@ MediaPipe wrist tracking
 → mapper node  
 → MoveIt Servo command  
 → ros2_control joint trajectory controller
-
-## Build
-
-```bash
-cd ~/capdi_teleop_openarm
-colcon build --symlink-install
-source install/setup.bash
